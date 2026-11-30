@@ -485,7 +485,7 @@ section {
     margin-top: 40px;
     padding: 17px 45px;
     border: 1px solid var(--champagne);
-    color: white;
+    color: var(--charcoal);
     text-decoration: none;
     font-size: 10px;
     letter-spacing: 3px;
